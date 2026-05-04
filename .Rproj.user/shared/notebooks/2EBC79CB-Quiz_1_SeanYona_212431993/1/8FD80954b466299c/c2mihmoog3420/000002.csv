@@ -1,0 +1,2 @@
+"0","#copy the data to the new folder and change it's name to DF1.csv
+cp ""ADS Q1-20260504/ADS_Q1/New_data/ecommerce_product_dataset.csv"" ANS1/DF1.csv"

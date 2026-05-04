@@ -1,0 +1,9 @@
+"0","discount_amount=$(tail -n 3 ANS1/DF1.csv | head -n 1 | cut -d ',' -f 8)
+if [ $discount_amount > 0 ]
+then
+echo ""discount amount is $discount_amount""
+else
+echo ""no discount""
+fi"
+"1","discount amount is 0.02
+"

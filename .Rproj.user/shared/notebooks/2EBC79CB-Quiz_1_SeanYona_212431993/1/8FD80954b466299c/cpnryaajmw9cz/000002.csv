@@ -1,0 +1,1007 @@
+"0","cut -d ',' -f 1-3,8 ANS1/DF1.csv"
+"1","ProductID,ProductName,Category,Discount
+1,Headphones,Electronics,0.08
+2,Headphones,Electronics,0.33
+3,Smartwatch,Electronics,0.31
+4,Smartphone,Electronics,0.49
+5,Laptop,Electronics,0.23
+6,Headphones,Electronics,0.48
+7,Laptop,Electronics,0.25
+8,Laptop,Electronics,0.1
+9,Smartphone,Electronics,0.45
+10,Smartwatch,Electronics,0.16
+11,Laptop,Electronics,0.27
+12,Headphones,Electronics,0.2
+13,Headphones,Electronics,0.3
+14,Laptop,Electronics,0.05
+15,Smartwatch,Electronics,0.28
+16,Headphones,Electronics,0.13
+17,Headphones,Electronics,0.24
+18,Smartwatch,Electronics,0.1
+19,Headphones,Electronics,0.4
+20,Smartwatch,Electronics,0.16
+21,Laptop,Electronics,0.41
+22,Headphones,Electronics,0.35
+23,Smartwatch,Electronics,0.2
+24,Smartwatch,Electronics,0.5
+25,Laptop,Electronics,0.07
+26,Smartwatch,Electronics,0.18
+27,Laptop,Electronics,0.27
+28,Smartphone,Electronics,0.43
+29,Headphones,Electronics,0.47
+30,Headphones,Electronics,0.13
+31,Laptop,Electronics,0.5
+32,Smartphone,Electronics,0.17
+33,Headphones,Electronics,0.43
+34,Smartwatch,Electronics,0
+35,Laptop,Electronics,0.01
+36,Smartwatch,Electronics,0.15
+37,Laptop,Electronics,0.45
+38,Smartphone,Electronics,0.1
+39,Headphones,Electronics,0.47
+40,Smartphone,Electronics,0.17
+41,Jacket,Clothing,0.19
+42,Jacket,Clothing,0.29
+43,Sweater,Clothing,0.44
+44,T-Shirt,Clothing,0.41
+45,Sweater,Clothing,0.32
+46,Sweater,Clothing,0.29
+47,T-Shirt,Clothing,0.41
+48,T-Shirt,Clothing,0.04
+49,Jacket,Clothing,0.26
+50,T-Shirt,Clothing,0.09
+51,Jacket,Clothing,0.08
+52,Jeans,Clothing,0.26
+53,Jeans,Clothing,0.08
+54,T-Shirt,Clothing,0.49
+55,Sweater,Clothing,0.09
+56,Jacket,Clothing,0.19
+57,Jeans,Clothing,0.04
+58,T-Shirt,Clothing,0.34
+59,T-Shirt,Clothing,0.1
+60,Jacket,Clothing,0.17
+61,T-Shirt,Clothing,0.14
+62,T-Shirt,Clothing,0.48
+63,T-Shirt,Clothing,0.19
+64,Jacket,Clothing,0.38
+65,T-Shirt,Clothing,0.19
+66,Jacket,Clothing,0.16
+67,Sweater,Clothing,0.05
+68,Sweater,Clothing,0.39
+69,Jeans,Clothing,0.37
+70,Jacket,Clothing,0.43
+71,Jeans,Clothing,0.35
+72,T-Shirt,Clothing,0.44
+73,T-Shirt,Clothing,0.39
+74,Jacket,Clothing,0.01
+75,Jeans,Clothing,0.37
+76,Jeans,Clothing,0.11
+77,Sweater,Clothing,0.02
+78,Sweater,Clothing,0.08
+79,Jacket,Clothing,0.37
+80,Jeans,Clothing,0.31
+81,Coffee Maker,Home & Kitchen,0.18
+82,Microwave,Home & Kitchen,0.14
+83,Microwave,Home & Kitchen,0.31
+84,Coffee Maker,Home & Kitchen,0.39
+85,Microwave,Home & Kitchen,0.48
+86,Blender,Home & Kitchen,0.01
+87,Coffee Maker,Home & Kitchen,0.38
+88,Toaster,Home & Kitchen,0.14
+89,Toaster,Home & Kitchen,0.24
+90,Coffee Maker,Home & Kitchen,0.4
+91,Microwave,Home & Kitchen,0.4
+92,Coffee Maker,Home & Kitchen,0.05
+93,Toaster,Home & Kitchen,0.26
+94,Blender,Home & Kitchen,0.03
+95,Toaster,Home & Kitchen,0.12
+96,Blender,Home & Kitchen,0.32
+97,Blender,Home & Kitchen,0.09
+98,Microwave,Home & Kitchen,0.02
+99,Blender,Home & Kitchen,0.25
+100,Toaster,Home & Kitchen,0.44
+101,Blender,Home & Kitchen,0.3
+102,Microwave,Home & Kitchen,0.18
+103,Toaster,Home & Kitchen,0.26
+104,Toaster,Home & Kitchen,0.01
+105,Microwave,Home & Kitchen,0.17
+106,Toaster,Home & Kitchen,0.27
+107,Coffee Maker,Home & Kitchen,0.18
+108,Toaster,Home & Kitchen,0.12
+109,Toaster,Home & Kitchen,0.04
+110,Coffee Maker,Home & Kitchen,0.21
+111,Toaster,Home & Kitchen,0.41
+112,Coffee Maker,Home & Kitchen,0.27
+113,Coffee Maker,Home & Kitchen,0.25
+114,Microwave,Home & Kitchen,0.25
+115,Blender,Home & Kitchen,0.27
+116,Toaster,Home & Kitchen,0.34
+117,Microwave,Home & Kitchen,0.05
+118,Coffee Maker,Home & Kitchen,0.47
+119,Blender,Home & Kitchen,0.38
+120,Microwave,Home & Kitchen,0.45
+121,Biography,Books,0.19
+122,Biography,Books,0.18
+123,Fantasy Book,Books,0.17
+124,Fantasy Book,Books,0.45
+125,Biography,Books,0.02
+126,Biography,Books,0.06
+127,Fantasy Book,Books,0.2
+128,Science Book,Books,0.3
+129,Biography,Books,0.23
+130,Fantasy Book,Books,0.13
+131,Science Book,Books,0.35
+132,Science Book,Books,0.42
+133,Biography,Books,0.46
+134,Science Book,Books,0.1
+135,Biography,Books,0.46
+136,Science Book,Books,0.46
+137,Novel,Books,0.14
+138,Biography,Books,0.28
+139,Novel,Books,0.2
+140,Biography,Books,0.24
+141,Biography,Books,0.27
+142,Biography,Books,0.04
+143,Biography,Books,0.01
+144,Biography,Books,0.13
+145,Novel,Books,0.44
+146,Biography,Books,0.4
+147,Biography,Books,0.01
+148,Science Book,Books,0.32
+149,Novel,Books,0.18
+150,Novel,Books,0.39
+151,Biography,Books,0.21
+152,Biography,Books,0.11
+153,Biography,Books,0.14
+154,Biography,Books,0.03
+155,Biography,Books,0.13
+156,Science Book,Books,0.46
+157,Biography,Books,0.04
+158,Novel,Books,0.15
+159,Biography,Books,0.24
+160,Science Book,Books,0.48
+161,Board Game,Toys & Games,0.21
+162,Board Game,Toys & Games,0
+163,Board Game,Toys & Games,0.07
+164,Puzzle,Toys & Games,0.38
+165,Puzzle,Toys & Games,0.49
+166,Puzzle,Toys & Games,0.28
+167,Puzzle,Toys & Games,0.46
+168,Puzzle,Toys & Games,0.23
+169,Action Figure,Toys & Games,0.24
+170,Puzzle,Toys & Games,0.16
+171,Action Figure,Toys & Games,0.31
+172,Puzzle,Toys & Games,0.26
+173,Puzzle,Toys & Games,0.04
+174,Toy Car,Toys & Games,0.38
+175,Toy Car,Toys & Games,0.18
+176,Board Game,Toys & Games,0.49
+177,Action Figure,Toys & Games,0.39
+178,Puzzle,Toys & Games,0.31
+179,Toy Car,Toys & Games,0.26
+180,Board Game,Toys & Games,0.41
+181,Board Game,Toys & Games,0.5
+182,Board Game,Toys & Games,0.11
+183,Action Figure,Toys & Games,0.2
+184,Action Figure,Toys & Games,0.16
+185,Puzzle,Toys & Games,0.13
+186,Board Game,Toys & Games,0.45
+187,Board Game,Toys & Games,0.41
+188,Board Game,Toys & Games,0.26
+189,Toy Car,Toys & Games,0.42
+190,Board Game,Toys & Games,0.44
+191,Action Figure,Toys & Games,0.11
+192,Toy Car,Toys & Games,0.1
+193,Puzzle,Toys & Games,0.27
+194,Puzzle,Toys & Games,0.17
+195,Board Game,Toys & Games,0.03
+196,Action Figure,Toys & Games,0.03
+197,Board Game,Toys & Games,0.32
+198,Action Figure,Toys & Games,0.13
+199,Action Figure,Toys & Games,0.4
+200,Toy Car,Toys & Games,0.07
+201,Fish Oil,Vitamins and supplements,0.21
+202,Fish Oil,Vitamins and supplements,0.36
+203,Protein Powder,Vitamins and supplements,0.24
+204,Protein Powder,Vitamins and supplements,0.39
+205,Protein Powder,Vitamins and supplements,0.46
+206,Vitamin D,Vitamins and supplements,0.34
+207,Fish Oil,Vitamins and supplements,0.4
+208,Multivitamin,Vitamins and supplements,0.2
+209,Fish Oil,Vitamins and supplements,0.45
+210,Vitamin D,Vitamins and supplements,0.07
+211,Fish Oil,Vitamins and supplements,0.47
+212,Multivitamin,Vitamins and supplements,0.07
+213,Fish Oil,Vitamins and supplements,0.34
+214,Vitamin D,Vitamins and supplements,0.31
+215,Protein Powder,Vitamins and supplements,0.31
+216,Vitamin D,Vitamins and supplements,0.23
+217,Multivitamin,Vitamins and supplements,0.08
+218,Fish Oil,Vitamins and supplements,0.44
+219,Protein Powder,Vitamins and supplements,0.5
+220,Vitamin D,Vitamins and supplements,0.21
+221,Vitamin D,Vitamins and supplements,0.37
+222,Protein Powder,Vitamins and supplements,0.27
+223,Multivitamin,Vitamins and supplements,0.3
+224,Vitamin D,Vitamins and supplements,0.11
+225,Protein Powder,Vitamins and supplements,0.2
+226,Fish Oil,Vitamins and supplements,0.43
+227,Fish Oil,Vitamins and supplements,0.29
+228,Vitamin D,Vitamins and supplements,0.13
+229,Vitamin D,Vitamins and supplements,0.23
+230,Vitamin D,Vitamins and supplements,0.07
+231,Protein Powder,Vitamins and supplements,0.08
+232,Multivitamin,Vitamins and supplements,0.35
+233,Vitamin D,Vitamins and supplements,0.13
+234,Protein Powder,Vitamins and supplements,0.09
+235,Multivitamin,Vitamins and supplements,0.49
+236,Vitamin D,Vitamins and supplements,0.29
+237,Vitamin D,Vitamins and supplements,0.47
+238,Fish Oil,Vitamins and supplements,0.09
+239,Vitamin D,Vitamins and supplements,0.12
+240,Vitamin D,Vitamins and supplements,0.34
+241,Sunscreen,Skin care,0.29
+242,Cleanser,Skin care,0.5
+243,Moisturizer,Skin care,0.2
+244,Cleanser,Skin care,0.22
+245,Toner,Skin care,0.32
+246,Moisturizer,Skin care,0.27
+247,Cleanser,Skin care,0.23
+248,Cleanser,Skin care,0.41
+249,Moisturizer,Skin care,0.3
+250,Cleanser,Skin care,0.1
+251,Sunscreen,Skin care,0.03
+252,Cleanser,Skin care,0.14
+253,Sunscreen,Skin care,0.36
+254,Toner,Skin care,0.43
+255,Sunscreen,Skin care,0.46
+256,Cleanser,Skin care,0.3
+257,Cleanser,Skin care,0.21
+258,Toner,Skin care,0.15
+259,Toner,Skin care,0.31
+260,Moisturizer,Skin care,0.11
+261,Sunscreen,Skin care,0.13
+"
+"1","262,Moisturizer,Skin care,0.22
+263,Moisturizer,Skin care,0.05
+264,Cleanser,Skin care,0.32
+265,Toner,Skin care,0.22
+266,Toner,Skin care,0.3
+267,Moisturizer,Skin care,0.33
+268,Cleanser,Skin care,0.04
+269,Moisturizer,Skin care,0.05
+270,Toner,Skin care,0.24
+271,Sunscreen,Skin care,0.46
+272,Moisturizer,Skin care,0.43
+273,Toner,Skin care,0.15
+274,Cleanser,Skin care,0.41
+275,Toner,Skin care,0.29
+276,Toner,Skin care,0.41
+277,Toner,Skin care,0.11
+278,Sunscreen,Skin care,0.17
+279,Cleanser,Skin care,0.24
+280,Cleanser,Skin care,0.41
+281,Mascara,Makeup,0.48
+282,Blush,Makeup,0.44
+283,Lipstick,Makeup,0.33
+284,Lipstick,Makeup,0.5
+285,Lipstick,Makeup,0.39
+286,Blush,Makeup,0.41
+287,Foundation,Makeup,0.07
+288,Mascara,Makeup,0.41
+289,Foundation,Makeup,0.13
+290,Blush,Makeup,0.31
+291,Foundation,Makeup,0.27
+292,Blush,Makeup,0.12
+293,Lipstick,Makeup,0.39
+294,Foundation,Makeup,0.4
+295,Foundation,Makeup,0.41
+296,Blush,Makeup,0.03
+297,Lipstick,Makeup,0.02
+298,Lipstick,Makeup,0.48
+299,Mascara,Makeup,0.47
+300,Lipstick,Makeup,0.03
+301,Lipstick,Makeup,0.38
+302,Mascara,Makeup,0.13
+303,Foundation,Makeup,0.4
+304,Blush,Makeup,0.31
+305,Mascara,Makeup,0.19
+306,Blush,Makeup,0.46
+307,Lipstick,Makeup,0.41
+308,Foundation,Makeup,0.11
+309,Blush,Makeup,0.16
+310,Foundation,Makeup,0.07
+311,Mascara,Makeup,0.37
+312,Foundation,Makeup,0.34
+313,Lipstick,Makeup,0
+314,Foundation,Makeup,0.33
+315,Foundation,Makeup,0.18
+316,Mascara,Makeup,0.1
+317,Lipstick,Makeup,0.5
+318,Foundation,Makeup,0.07
+319,Blush,Makeup,0.19
+320,Lipstick,Makeup,0.28
+321,Denim Jacket,Coats and jackets,0.16
+322,Rain Jacket,Coats and jackets,0.26
+323,Denim Jacket,Coats and jackets,0.19
+324,Denim Jacket,Coats and jackets,0.32
+325,Denim Jacket,Coats and jackets,0.5
+326,Leather Jacket,Coats and jackets,0.49
+327,Winter Coat,Coats and jackets,0.46
+328,Leather Jacket,Coats and jackets,0.23
+329,Denim Jacket,Coats and jackets,0.36
+330,Denim Jacket,Coats and jackets,0.07
+331,Denim Jacket,Coats and jackets,0.02
+332,Leather Jacket,Coats and jackets,0.14
+333,Winter Coat,Coats and jackets,0.03
+334,Winter Coat,Coats and jackets,0.12
+335,Leather Jacket,Coats and jackets,0.21
+336,Winter Coat,Coats and jackets,0.36
+337,Leather Jacket,Coats and jackets,0.06
+338,Denim Jacket,Coats and jackets,0.26
+339,Rain Jacket,Coats and jackets,0.27
+340,Rain Jacket,Coats and jackets,0.42
+341,Rain Jacket,Coats and jackets,0.15
+342,Denim Jacket,Coats and jackets,0.25
+343,Denim Jacket,Coats and jackets,0.01
+344,Leather Jacket,Coats and jackets,0.49
+345,Winter Coat,Coats and jackets,0.2
+346,Leather Jacket,Coats and jackets,0.1
+347,Denim Jacket,Coats and jackets,0.16
+348,Leather Jacket,Coats and jackets,0.4
+349,Leather Jacket,Coats and jackets,0.25
+350,Leather Jacket,Coats and jackets,0.16
+351,Leather Jacket,Coats and jackets,0.49
+352,Rain Jacket,Coats and jackets,0.21
+353,Leather Jacket,Coats and jackets,0.41
+354,Leather Jacket,Coats and jackets,0.27
+355,Denim Jacket,Coats and jackets,0.18
+356,Denim Jacket,Coats and jackets,0.41
+357,Denim Jacket,Coats and jackets,0.31
+358,Denim Jacket,Coats and jackets,0.49
+359,Denim Jacket,Coats and jackets,0
+360,Denim Jacket,Coats and jackets,0.32
+361,Road Bike,Bicycles,0.2
+362,Mountain Bike,Bicycles,0.45
+363,Hybrid Bike,Bicycles,0.43
+364,Hybrid Bike,Bicycles,0.02
+365,Road Bike,Bicycles,0.49
+366,Mountain Bike,Bicycles,0.28
+367,Electric Bike,Bicycles,0.06
+368,Mountain Bike,Bicycles,0.11
+369,Mountain Bike,Bicycles,0.09
+370,Mountain Bike,Bicycles,0.13
+371,Mountain Bike,Bicycles,0.3
+372,Mountain Bike,Bicycles,0.48
+373,Hybrid Bike,Bicycles,0.39
+374,Road Bike,Bicycles,0.39
+375,Hybrid Bike,Bicycles,0.13
+376,Hybrid Bike,Bicycles,0.45
+377,Electric Bike,Bicycles,0.49
+378,Mountain Bike,Bicycles,0.24
+379,Mountain Bike,Bicycles,0.02
+380,Road Bike,Bicycles,0.2
+381,Mountain Bike,Bicycles,0.17
+382,Mountain Bike,Bicycles,0.23
+383,Mountain Bike,Bicycles,0.45
+384,Mountain Bike,Bicycles,0.36
+385,Road Bike,Bicycles,0.3
+386,Road Bike,Bicycles,0.05
+387,Mountain Bike,Bicycles,0.47
+388,Mountain Bike,Bicycles,0.25
+389,Mountain Bike,Bicycles,0.06
+390,Road Bike,Bicycles,0.15
+391,Mountain Bike,Bicycles,0.11
+392,Electric Bike,Bicycles,0.2
+393,Mountain Bike,Bicycles,0.19
+394,Electric Bike,Bicycles,0.29
+395,Electric Bike,Bicycles,0.08
+396,Mountain Bike,Bicycles,0.01
+397,Hybrid Bike,Bicycles,0.11
+398,Hybrid Bike,Bicycles,0.25
+399,Electric Bike,Bicycles,0.21
+400,Road Bike,Bicycles,0.45
+401,Sketchbook,Art and crafting materials,0.49
+402,Brushes,Art and crafting materials,0.27
+403,Paint Set,Art and crafting materials,0.18
+404,Brushes,Art and crafting materials,0.48
+405,Brushes,Art and crafting materials,0.24
+406,Brushes,Art and crafting materials,0.23
+407,Canvas,Art and crafting materials,0.11
+408,Paint Set,Art and crafting materials,0.02
+409,Paint Set,Art and crafting materials,0.26
+410,Canvas,Art and crafting materials,0.28
+411,Canvas,Art and crafting materials,0.22
+412,Canvas,Art and crafting materials,0.03
+413,Paint Set,Art and crafting materials,0.26
+414,Brushes,Art and crafting materials,0.02
+415,Sketchbook,Art and crafting materials,0.4
+416,Canvas,Art and crafting materials,0.1
+417,Canvas,Art and crafting materials,0.42
+418,Paint Set,Art and crafting materials,0.44
+419,Brushes,Art and crafting materials,0.03
+420,Brushes,Art and crafting materials,0
+421,Sketchbook,Art and crafting materials,0.4
+422,Canvas,Art and crafting materials,0.12
+423,Sketchbook,Art and crafting materials,0.29
+424,Paint Set,Art and crafting materials,0.18
+425,Sketchbook,Art and crafting materials,0.32
+426,Sketchbook,Art and crafting materials,0.46
+427,Brushes,Art and crafting materials,0.03
+428,Brushes,Art and crafting materials,0.36
+429,Paint Set,Art and crafting materials,0.47
+430,Canvas,Art and crafting materials,0.43
+431,Sketchbook,Art and crafting materials,0.19
+432,Paint Set,Art and crafting materials,0.47
+433,Brushes,Art and crafting materials,0.33
+434,Canvas,Art and crafting materials,0.13
+435,Canvas,Art and crafting materials,0.24
+436,Canvas,Art and crafting materials,0.38
+437,Paint Set,Art and crafting materials,0.43
+438,Paint Set,Art and crafting materials,0.47
+439,Brushes,Art and crafting materials,0.36
+440,Canvas,Art and crafting materials,0.41
+441,Coffee Mug,Drinkware,0.19
+442,Water Bottle,Drinkware,0.37
+443,Tea Cup,Drinkware,0.48
+444,Water Bottle,Drinkware,0.11
+445,Tea Cup,Drinkware,0.18
+446,Wine Glass,Drinkware,0.26
+447,Water Bottle,Drinkware,0.49
+448,Coffee Mug,Drinkware,0.15
+449,Wine Glass,Drinkware,0.12
+450,Wine Glass,Drinkware,0.5
+451,Tea Cup,Drinkware,0.39
+452,Water Bottle,Drinkware,0.39
+453,Wine Glass,Drinkware,0.13
+454,Tea Cup,Drinkware,0.03
+455,Water Bottle,Drinkware,0.21
+456,Wine Glass,Drinkware,0.14
+457,Water Bottle,Drinkware,0.08
+458,Tea Cup,Drinkware,0.4
+459,Tea Cup,Drinkware,0.25
+460,Wine Glass,Drinkware,0.46
+461,Water Bottle,Drinkware,0.37
+462,Coffee Mug,Drinkware,0.2
+463,Water Bottle,Drinkware,0.28
+464,Water Bottle,Drinkware,0.19
+465,Wine Glass,Drinkware,0.26
+466,Water Bottle,Drinkware,0
+467,Water Bottle,Drinkware,0.26
+468,Wine Glass,Drinkware,0.29
+469,Water Bottle,Drinkware,0.21
+470,Coffee Mug,Drinkware,0.25
+471,Coffee Mug,Drinkware,0.11
+472,Tea Cup,Drinkware,0.42
+473,Wine Glass,Drinkware,0.21
+474,Water Bottle,Drinkware,0.13
+475,Tea Cup,Drinkware,0.03
+476,Wine Glass,Drinkware,0.33
+477,Coffee Mug,Drinkware,0.02
+478,Water Bottle,Drinkware,0.18
+479,Tea Cup,Drinkware,0.12
+480,Wine Glass,Drinkware,0.32
+481,Eau de Toilette,Perfume and cologne,0.14
+482,Eau de Toilette,Perfume and cologne,0.3
+483,Body Spray,Perfume and cologne,0.39
+484,Perfume Oil,Perfume and cologne,0.15
+485,Eau de Parfum,Perfume and cologne,0.18
+486,Eau de Toilette,Perfume and cologne,0.46
+487,Eau de Parfum,Perfume and cologne,0.1
+488,Eau de Toilette,Perfume and cologne,0.38
+489,Eau de Parfum,Perfume and cologne,0.25
+490,Perfume Oil,Perfume and cologne,0.01
+491,Eau de Toilette,Perfume and cologne,0.41
+492,Body Spray,Perfume and cologne,0.06
+493,Eau de Toilette,Perfume and cologne,0.43
+494,Perfume Oil,Perfume and cologne,0.25
+495,Eau de Toilette,Perfume and cologne,0.31
+496,Perfume Oil,Perfume and cologne,0.18
+497,Eau de Parfum,Perfume and cologne,0.18
+498,Eau de Toilette,Perfume and cologne,0.47
+499,Eau de Toilette,Perfume and cologne,0.38
+500,Perfume Oil,Perfume and cologne,0.03
+501,Eau"
+"1"," de Parfum,Perfume and cologne,0.37
+502,Eau de Parfum,Perfume and cologne,0.24
+503,Perfume Oil,Perfume and cologne,0.3
+504,Body Spray,Perfume and cologne,0.23
+505,Eau de Toilette,Perfume and cologne,0.34
+506,Perfume Oil,Perfume and cologne,0.43
+507,Eau de Toilette,Perfume and cologne,0.44
+508,Eau de Toilette,Perfume and cologne,0.01
+509,Eau de Parfum,Perfume and cologne,0.42
+510,Eau de Toilette,Perfume and cologne,0.22
+511,Body Spray,Perfume and cologne,0.41
+512,Body Spray,Perfume and cologne,0.32
+513,Eau de Parfum,Perfume and cologne,0.37
+514,Eau de Parfum,Perfume and cologne,0.18
+515,Eau de Toilette,Perfume and cologne,0.17
+516,Body Spray,Perfume and cologne,0.31
+517,Eau de Toilette,Perfume and cologne,0.4
+518,Eau de Parfum,Perfume and cologne,0.23
+519,Body Spray,Perfume and cologne,0.27
+520,Body Spray,Perfume and cologne,0.3
+521,White Wine,Wine,0.46
+522,Rose Wine,Wine,0.46
+523,Red Wine,Wine,0.34
+524,Red Wine,Wine,0.27
+525,Rose Wine,Wine,0.48
+526,White Wine,Wine,0.16
+527,White Wine,Wine,0.43
+528,Red Wine,Wine,0.15
+529,Rose Wine,Wine,0.06
+530,Sparkling Wine,Wine,0.08
+531,White Wine,Wine,0.32
+532,Red Wine,Wine,0.2
+533,Rose Wine,Wine,0.21
+534,Rose Wine,Wine,0.25
+535,White Wine,Wine,0.35
+536,Red Wine,Wine,0.2
+537,White Wine,Wine,0.4
+538,Red Wine,Wine,0.13
+539,Sparkling Wine,Wine,0.42
+540,Rose Wine,Wine,0.41
+541,Rose Wine,Wine,0.01
+542,White Wine,Wine,0.27
+543,Sparkling Wine,Wine,0.26
+544,Sparkling Wine,Wine,0.04
+545,Sparkling Wine,Wine,0.17
+546,White Wine,Wine,0.05
+547,Sparkling Wine,Wine,0.39
+548,Rose Wine,Wine,0.1
+549,Rose Wine,Wine,0.37
+550,Rose Wine,Wine,0.29
+551,White Wine,Wine,0.1
+552,Sparkling Wine,Wine,0.36
+553,Sparkling Wine,Wine,0.23
+554,Red Wine,Wine,0.47
+555,Red Wine,Wine,0.14
+556,Rose Wine,Wine,0.39
+557,Sparkling Wine,Wine,0.22
+558,Rose Wine,Wine,0.41
+559,White Wine,Wine,0.44
+560,Red Wine,Wine,0.29
+561,Knee-High Socks,Socks,0.4
+562,Ankle Socks,Socks,0.48
+563,Wool Socks,Socks,0.16
+564,Ankle Socks,Socks,0.02
+565,Ankle Socks,Socks,0.2
+566,Knee-High Socks,Socks,0.35
+567,Knee-High Socks,Socks,0.19
+568,Ankle Socks,Socks,0.32
+569,Knee-High Socks,Socks,0.42
+570,Cotton Socks,Socks,0.25
+571,Ankle Socks,Socks,0.37
+572,Wool Socks,Socks,0.33
+573,Cotton Socks,Socks,0.35
+574,Cotton Socks,Socks,0.2
+575,Wool Socks,Socks,0.05
+576,Knee-High Socks,Socks,0.44
+577,Ankle Socks,Socks,0.1
+578,Knee-High Socks,Socks,0.11
+579,Ankle Socks,Socks,0.03
+580,Wool Socks,Socks,0.47
+581,Cotton Socks,Socks,0.03
+582,Ankle Socks,Socks,0.06
+583,Ankle Socks,Socks,0.12
+584,Ankle Socks,Socks,0.49
+585,Knee-High Socks,Socks,0.08
+586,Cotton Socks,Socks,0.08
+587,Knee-High Socks,Socks,0.24
+588,Ankle Socks,Socks,0.21
+589,Wool Socks,Socks,0.02
+590,Wool Socks,Socks,0.24
+591,Ankle Socks,Socks,0.2
+592,Knee-High Socks,Socks,0.44
+593,Wool Socks,Socks,0.49
+594,Wool Socks,Socks,0.09
+595,Wool Socks,Socks,0.19
+596,Knee-High Socks,Socks,0.28
+597,Ankle Socks,Socks,0.26
+598,Wool Socks,Socks,0.38
+599,Knee-High Socks,Socks,0.15
+600,Cotton Socks,Socks,0.38
+601,Silk Sheets,Bedsheets,0.38
+602,Silk Sheets,Bedsheets,0.32
+603,Linen Sheets,Bedsheets,0.31
+604,Bamboo Sheets,Bedsheets,0.38
+605,Bamboo Sheets,Bedsheets,0.46
+606,Linen Sheets,Bedsheets,0.06
+607,Cotton Sheets,Bedsheets,0.03
+608,Linen Sheets,Bedsheets,0.17
+609,Linen Sheets,Bedsheets,0.3
+610,Bamboo Sheets,Bedsheets,0.44
+611,Silk Sheets,Bedsheets,0.36
+612,Linen Sheets,Bedsheets,0.04
+613,Bamboo Sheets,Bedsheets,0.23
+614,Linen Sheets,Bedsheets,0.22
+615,Linen Sheets,Bedsheets,0.38
+616,Silk Sheets,Bedsheets,0.03
+617,Bamboo Sheets,Bedsheets,0.45
+618,Linen Sheets,Bedsheets,0.36
+619,Cotton Sheets,Bedsheets,0.06
+620,Silk Sheets,Bedsheets,0.08
+621,Cotton Sheets,Bedsheets,0.29
+622,Silk Sheets,Bedsheets,0.28
+623,Linen Sheets,Bedsheets,0.23
+624,Silk Sheets,Bedsheets,0.37
+625,Silk Sheets,Bedsheets,0.39
+626,Silk Sheets,Bedsheets,0.07
+627,Cotton Sheets,Bedsheets,0.31
+628,Linen Sheets,Bedsheets,0.24
+629,Silk Sheets,Bedsheets,0.04
+630,Cotton Sheets,Bedsheets,0.4
+631,Cotton Sheets,Bedsheets,0.06
+632,Cotton Sheets,Bedsheets,0.2
+633,Bamboo Sheets,Bedsheets,0.03
+634,Linen Sheets,Bedsheets,0.04
+635,Linen Sheets,Bedsheets,0.31
+636,Linen Sheets,Bedsheets,0.34
+637,Silk Sheets,Bedsheets,0.02
+638,Bamboo Sheets,Bedsheets,0.16
+639,Linen Sheets,Bedsheets,0.47
+640,Silk Sheets,Bedsheets,0.16
+641,Framed Poster,Posters and artwork,0.07
+642,Canvas Print,Posters and artwork,0.46
+643,Canvas Print,Posters and artwork,0.45
+644,Art Print,Posters and artwork,0.49
+645,Framed Poster,Posters and artwork,0.47
+646,Digital Art,Posters and artwork,0.23
+647,Digital Art,Posters and artwork,0.11
+648,Digital Art,Posters and artwork,0.38
+649,Canvas Print,Posters and artwork,0.3
+650,Digital Art,Posters and artwork,0.07
+651,Canvas Print,Posters and artwork,0.21
+652,Digital Art,Posters and artwork,0.12
+653,Art Print,Posters and artwork,0.35
+654,Digital Art,Posters and artwork,0.21
+655,Digital Art,Posters and artwork,0.47
+656,Art Print,Posters and artwork,0.11
+657,Framed Poster,Posters and artwork,0.2
+658,Framed Poster,Posters and artwork,0.08
+659,Canvas Print,Posters and artwork,0.09
+660,Canvas Print,Posters and artwork,0.49
+661,Art Print,Posters and artwork,0.07
+662,Canvas Print,Posters and artwork,0.34
+663,Canvas Print,Posters and artwork,0.49
+664,Art Print,Posters and artwork,0.49
+665,Digital Art,Posters and artwork,0.28
+666,Canvas Print,Posters and artwork,0.28
+667,Canvas Print,Posters and artwork,0.25
+668,Digital Art,Posters and artwork,0.06
+669,Digital Art,Posters and artwork,0.44
+670,Art Print,Posters and artwork,0.01
+671,Art Print,Posters and artwork,0.13
+672,Framed Poster,Posters and artwork,0.37
+673,Canvas Print,Posters and artwork,0.01
+674,Art Print,Posters and artwork,0.27
+675,Framed Poster,Posters and artwork,0.08
+676,Framed Poster,Posters and artwork,0.4
+677,Canvas Print,Posters and artwork,0.5
+678,Art Print,Posters and artwork,0
+679,Framed Poster,Posters and artwork,0.02
+680,Framed Poster,Posters and artwork,0.41
+681,Soy Candle,Candles,0.2
+682,Beeswax Candle,Candles,0.16
+683,Soy Candle,Candles,0.48
+684,Scented Candle,Candles,0.3
+685,Scented Candle,Candles,0.41
+686,Beeswax Candle,Candles,0.23
+687,Scented Candle,Candles,0.34
+688,Beeswax Candle,Candles,0.06
+689,Pillar Candle,Candles,0.37
+690,Scented Candle,Candles,0.25
+691,Beeswax Candle,Candles,0.14
+692,Scented Candle,Candles,0.05
+693,Beeswax Candle,Candles,0.02
+694,Pillar Candle,Candles,0.49
+695,Soy Candle,Candles,0.09
+696,Soy Candle,Candles,0.16
+697,Scented Candle,Candles,0.31
+698,Beeswax Candle,Candles,0.16
+699,Soy Candle,Candles,0.03
+700,Beeswax Candle,Candles,0.06
+701,Soy Candle,Candles,0.03
+702,Soy Candle,Candles,0.24
+703,Soy Candle,Candles,0.02
+704,Pillar Candle,Candles,0.29
+705,Soy Candle,Candles,0.2
+706,Beeswax Candle,Candles,0.26
+707,Scented Candle,Candles,0.41
+708,Scented Candle,Candles,0.49
+709,Soy Candle,Candles,0.26
+710,Scented Candle,Candles,0.31
+711,Scented Candle,Candles,0.18
+712,American Flag,Flags,0.45
+713,Scented Candle,Candles,0.29
+714,Scented Candle,Candles,0.23
+715,Scented Candle,Candles,0.3
+716,Beeswax Candle,Candles,0.41
+717,Scented Candle,Candles,0.04
+718,Beeswax Candle,Candles,0.3
+719,Soy Candle,Candles,0.42
+720,Pillar Candle,Candles,0.5
+721,Body Lotion,Bath and body,0.02
+722,Body Scrub,Bath and body,0.29
+723,Body Scrub,Bath and body,0.34
+724,Bath Salts,Bath and body,0.46
+725,Body Scrub,Bath and body,0.21
+726,Body Scrub,Bath and body,0.05
+727,Body Scrub,Bath and body,0.08
+728,Body Lotion,Bath and body,0.24
+729,Bath Salts,Bath and body,0.42
+730,Body Lotion,Bath and body,0.2
+731,Bath Salts,Bath and body,0.21
+732,Bath Salts,Bath and body,0.48
+733,Bath Salts,Bath and body,0.26
+734,Body Scrub,Bath and body,0.01
+735,Shower Gel,Bath and body,0.18
+736,Bath Salts,Bath and body,0.3
+737,Shower Gel,Bath and body,0.11
+738,Body Scrub,Bath and body,0.13
+739,Shower Gel,Bath and body,0.07
+740,Body Scrub,Bath and body,0.26
+741,Body Lotion,Bath and body,0.01
+742,Body Scrub,Bath and body,0.02
+743,Body Scrub,Bath and body,0.1
+744,Bath Salts,Bath and body,0.4
+745,Body Lotion,Bath and body,0.13
+746,Bath Salts,Bath and body,0.29
+747,Shower Gel,Bath and body,0.26
+748,Body Scrub,Bath and body,0.19
+749,Shower Gel,Bath and body,0.08
+750,Bath Salts,Bath and body,0.41
+751,Body Lotion,Bath and body,0.16
+752,Body Lotion,Bath and body,0.4"
+"1","3
+753,Body Scrub,Bath and body,0.26
+754,Body Scrub,Bath and body,0.15
+755,Bath Salts,Bath and body,0.03
+756,Shower Gel,Bath and body,0.25
+757,Body Lotion,Bath and body,0.2
+758,Body Scrub,Bath and body,0.16
+759,Body Lotion,Bath and body,0.45
+760,Bath Salts,Bath and body,0.15
+761,Dutch Oven,Cookware,0.05
+762,Frying Pan,Cookware,0.12
+763,Dutch Oven,Cookware,0.34
+764,Dutch Oven,Cookware,0.4
+765,Dutch Oven,Cookware,0.32
+766,Dutch Oven,Cookware,0.1
+767,Frying Pan,Cookware,0.3
+768,Grill Pan,Cookware,0.23
+769,Saucepan,Cookware,0.31
+770,Frying Pan,Cookware,0.12
+771,Dutch Oven,Cookware,0.07
+772,Saucepan,Cookware,0.09
+773,Saucepan,Cookware,0.21
+774,Frying Pan,Cookware,0.21
+775,Frying Pan,Cookware,0.3
+776,Saucepan,Cookware,0.24
+777,Frying Pan,Cookware,0.38
+778,Frying Pan,Cookware,0.15
+779,Dutch Oven,Cookware,0.06
+780,Frying Pan,Cookware,0.02
+781,Frying Pan,Cookware,0.25
+782,Dutch Oven,Cookware,0.02
+783,Frying Pan,Cookware,0.27
+784,Grill Pan,Cookware,0.43
+785,Frying Pan,Cookware,0.41
+786,Saucepan,Cookware,0.09
+787,Saucepan,Cookware,0.45
+788,Frying Pan,Cookware,0.5
+789,Frying Pan,Cookware,0.16
+790,Frying Pan,Cookware,0.04
+791,Saucepan,Cookware,0.01
+792,Grill Pan,Cookware,0.44
+793,Dutch Oven,Cookware,0.38
+794,Grill Pan,Cookware,0.25
+795,Grill Pan,Cookware,0.2
+796,Saucepan,Cookware,0.48
+797,Dutch Oven,Cookware,0.07
+798,Grill Pan,Cookware,0.17
+799,Dutch Oven,Cookware,0.37
+800,Dutch Oven,Cookware,0.34
+801,Nail File,Nail care,0.48
+802,Nail Clippers,Nail care,0.41
+803,Nail File,Nail care,0.26
+804,Nail Polish,Nail care,0.16
+805,Nail Polish,Nail care,0.27
+806,Nail Polish,Nail care,0.24
+807,Nail Clippers,Nail care,0.1
+808,Nail Polish,Nail care,0.44
+809,Nail Polish,Nail care,0.06
+810,Cuticle Oil,Nail care,0.25
+811,Cuticle Oil,Nail care,0.13
+812,Nail Clippers,Nail care,0.28
+813,Nail Polish,Nail care,0.18
+814,Nail Polish,Nail care,0.37
+815,Nail Polish,Nail care,0.37
+816,Nail Clippers,Nail care,0.06
+817,Nail Polish,Nail care,0.27
+818,Nail File,Nail care,0.27
+819,Nail File,Nail care,0.01
+820,Nail Polish,Nail care,0.47
+821,Nail Clippers,Nail care,0.17
+822,Nail File,Nail care,0.42
+823,Nail Polish,Nail care,0.43
+824,Nail Clippers,Nail care,0.41
+825,Nail Polish,Nail care,0.16
+826,Nail File,Nail care,0.36
+827,Nail Clippers,Nail care,0.06
+828,Cuticle Oil,Nail care,0.35
+829,Nail Polish,Nail care,0.38
+830,Nail Clippers,Nail care,0.24
+831,Cuticle Oil,Nail care,0.13
+832,Nail Clippers,Nail care,0.07
+833,Nail Clippers,Nail care,0.42
+834,Nail File,Nail care,0.28
+835,Nail Clippers,Nail care,0.14
+836,Cuticle Oil,Nail care,0.42
+837,Nail File,Nail care,0.06
+838,Nail Clippers,Nail care,0.22
+839,Nail File,Nail care,0.43
+840,Nail File,Nail care,0.18
+841,Thongs,Underwear,0.3
+842,Thongs,Underwear,0.1
+843,Thongs,Underwear,0.46
+844,Boxers,Underwear,0.05
+845,Briefs,Underwear,0.3
+846,Boxers,Underwear,0.4
+847,Panties,Underwear,0.24
+848,Thongs,Underwear,0.38
+849,Thongs,Underwear,0.23
+850,Panties,Underwear,0.49
+851,Panties,Underwear,0.44
+852,Thongs,Underwear,0.06
+853,Boxers,Underwear,0.05
+854,Boxers,Underwear,0.46
+855,Boxers,Underwear,0.12
+856,Panties,Underwear,0.12
+857,Boxers,Underwear,0.16
+858,Boxers,Underwear,0.46
+859,Briefs,Underwear,0.03
+860,Briefs,Underwear,0.04
+861,Panties,Underwear,0.4
+862,Thongs,Underwear,0.36
+863,Panties,Underwear,0.48
+864,Briefs,Underwear,0.02
+865,Thongs,Underwear,0.03
+866,Boxers,Underwear,0.33
+867,Briefs,Underwear,0.1
+868,Thongs,Underwear,0.23
+869,Boxers,Underwear,0.03
+870,Thongs,Underwear,0.02
+871,Briefs,Underwear,0.28
+872,Thongs,Underwear,0.24
+873,Briefs,Underwear,0.47
+874,Briefs,Underwear,0.48
+875,Briefs,Underwear,0.35
+876,Panties,Underwear,0.26
+877,Boxers,Underwear,0.17
+878,Boxers,Underwear,0.31
+879,Boxers,Underwear,0.35
+880,Panties,Underwear,0.2
+881,Oil Filter,Motor vehicle parts,0.27
+882,Oil Filter,Motor vehicle parts,0.39
+883,Brake Pads,Motor vehicle parts,0.02
+884,Spark Plugs,Motor vehicle parts,0.11
+885,Spark Plugs,Motor vehicle parts,0.26
+886,Car Battery,Motor vehicle parts,0.43
+887,Oil Filter,Motor vehicle parts,0.12
+888,Spark Plugs,Motor vehicle parts,0.42
+889,Oil Filter,Motor vehicle parts,0.37
+890,Car Battery,Motor vehicle parts,0.02
+891,Car Battery,Motor vehicle parts,0.29
+892,Car Battery,Motor vehicle parts,0.25
+893,Oil Filter,Motor vehicle parts,0.34
+894,Brake Pads,Motor vehicle parts,0.48
+895,Brake Pads,Motor vehicle parts,0.04
+896,Car Battery,Motor vehicle parts,0.11
+897,Car Battery,Motor vehicle parts,0.12
+898,Oil Filter,Motor vehicle parts,0.05
+899,Brake Pads,Motor vehicle parts,0.03
+900,Brake Pads,Motor vehicle parts,0.22
+901,Spark Plugs,Motor vehicle parts,0.03
+902,Brake Pads,Motor vehicle parts,0.28
+903,Car Battery,Motor vehicle parts,0.28
+904,Oil Filter,Motor vehicle parts,0.46
+905,Brake Pads,Motor vehicle parts,0.46
+906,Brake Pads,Motor vehicle parts,0.45
+907,Spark Plugs,Motor vehicle parts,0.32
+908,Spark Plugs,Motor vehicle parts,0.43
+909,Oil Filter,Motor vehicle parts,0.08
+910,Spark Plugs,Motor vehicle parts,0.13
+911,Brake Pads,Motor vehicle parts,0.31
+912,Spark Plugs,Motor vehicle parts,0.47
+913,Spark Plugs,Motor vehicle parts,0.14
+914,Spark Plugs,Motor vehicle parts,0.33
+915,Spark Plugs,Motor vehicle parts,0.01
+916,Oil Filter,Motor vehicle parts,0.13
+917,Spark Plugs,Motor vehicle parts,0.41
+918,Brake Pads,Motor vehicle parts,0.32
+919,Oil Filter,Motor vehicle parts,0.49
+920,Brake Pads,Motor vehicle parts,0.03
+921,Charger,Mobile phone accessories,0.36
+922,Charger,Mobile phone accessories,0.25
+923,Screen Protector,Mobile phone accessories,0.1
+924,Charger,Mobile phone accessories,0.26
+925,Screen Protector,Mobile phone accessories,0.38
+926,Earbuds,Mobile phone accessories,0.2
+927,Screen Protector,Mobile phone accessories,0.27
+928,Earbuds,Mobile phone accessories,0.42
+929,Phone Case,Mobile phone accessories,0.06
+930,Phone Case,Mobile phone accessories,0.17
+931,Screen Protector,Mobile phone accessories,0.35
+932,Earbuds,Mobile phone accessories,0.15
+933,Charger,Mobile phone accessories,0.08
+934,Charger,Mobile phone accessories,0.24
+935,Earbuds,Mobile phone accessories,0.32
+936,Earbuds,Mobile phone accessories,0.25
+937,Phone Case,Mobile phone accessories,0.45
+938,Charger,Mobile phone accessories,0.1
+939,Screen Protector,Mobile phone accessories,0.23
+940,Earbuds,Mobile phone accessories,0.41
+941,Earbuds,Mobile phone accessories,0.23
+942,Phone Case,Mobile phone accessories,0.08
+943,Screen Protector,Mobile phone accessories,0.31
+944,Screen Protector,Mobile phone accessories,0.42
+945,Phone Case,Mobile phone accessories,0.07
+946,Charger,Mobile phone accessories,0.22
+947,Charger,Mobile phone accessories,0.22
+948,Phone Case,Mobile phone accessories,0.44
+949,Phone Case,Mobile phone accessories,0.01
+950,Screen Protector,Mobile phone accessories,0.47
+951,Screen Protector,Mobile phone accessories,0.46
+952,Earbuds,Mobile phone accessories,0.34
+953,Earbuds,Mobile phone accessories,0.48
+954,Screen Protector,Mobile phone accessories,0.1
+955,Phone Case,Mobile phone accessories,0.21
+956,Earbuds,Mobile phone accessories,0.03
+957,Earbuds,Mobile phone accessories,0.22
+958,Earbuds,Mobile phone accessories,0.18
+959,Phone Case,Mobile phone accessories,0.3
+960,Phone Case,Mobile phone accessories,0.31
+961,Throw Blanket,Blankets,0.37
+962,Throw Blanket,Blankets,0.2
+963,Electric Blanket,Blankets,0.23
+964,Fleece Blanket,Blankets,0.13
+965,Electric Blanket,Blankets,0.03
+966,Fleece Blanket,Blankets,0.22
+967,Weighted Blanket,Blankets,0.25
+968,Weighted Blanket,Blankets,0.36
+969,Throw Blanket,Blankets,0.42
+970,Weighted Blanket,Blankets,0.06
+971,Weighted Blanket,Blankets,0.15
+972,Throw Blanket,Blankets,0.06
+973,Electric Blanket,Blankets,0.05
+974,Throw Blanket,Blankets,0.24
+975,Throw Blanket,Blankets,0.17
+976,Throw Blanket,Blankets,0.4
+977,Throw Blanket,Blankets,0.48
+978,Weighted Blanket,Blankets,0.07
+979,Throw Blanket,Blankets,0.31
+980,Fleece Blanket,Blankets,0.24
+981,Electric Blanket,Blankets,0.41
+982,Weighted Blanket,Blankets,0.48
+983,Fleece Blanket,Blankets,0.01
+984,Electric Blanket,Blankets,0.47
+985,Fleece Blanket,Blankets,0.36
+986,Throw Blanket,Blankets,0.24
+987,Fleece Blanket,Blankets,0.08
+988,Throw Blanket,Blankets,0.4
+989,Throw Blanket,Blankets,0.07
+990,Throw Blanket,Blankets,0.05
+991,Throw Blanket,Blankets,0.48
+992,Throw Blanket,Blankets,0.44
+993,Electric Blanket,Blanke"
+"1","ts,0.08
+994,Fleece Blanket,Blankets,0.47
+995,Weighted Blanket,Blankets,0.17
+996,Throw Blanket,Blankets,0.46
+997,Fleece Blanket,Blankets,0.39
+998,Throw Blanket,Blankets,0.02
+999,Weighted Blanket,Blankets,0.34
+1000,Throw Blanket,Blankets,0.38
+"

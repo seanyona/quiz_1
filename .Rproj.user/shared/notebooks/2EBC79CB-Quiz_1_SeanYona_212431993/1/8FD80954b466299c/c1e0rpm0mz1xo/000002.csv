@@ -1,0 +1,9 @@
+"0","echo ""Flags: $(grep -c ""Flags"" ANS1/DF1.csv)""
+echo ""Cookware: $(grep -c ""Cookware"" ANS1/DF1.csv)""
+echo ""Electronics: $(grep -c ""Electronics"" ANS1/DF1.csv)"""
+"1","Flags: 1
+"
+"1","Cookware: 40
+"
+"1","Electronics: 40
+"
