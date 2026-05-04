@@ -81,7 +81,7 @@ git config --global user.email yonasean@gmail.com
 ```
 
 ```{bash}
-#adds to the git ignore the file that 
+#adds to the git ignore the file that it is having trouble with
 echo ".Rproj.user/" >> gitignore
 #adds all files in my current directory to the git repository
 git add .
