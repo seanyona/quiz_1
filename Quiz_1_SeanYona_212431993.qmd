@@ -1,7 +1,7 @@
 ---
 title: "Quiz_1_SeanYona_212431993"
 format: html
-editor: visual
+engine: knitr
 ---
 
 # part 1
@@ -34,7 +34,8 @@ cp "ADS Q1-20260504/ADS_Q1/New_data/ecommerce_product_dataset.csv" ANS1/DF1.csv
 
 ```{bash}
 #delete the report directory
-rm -r "ADS Q1-20260504/ADS_Q1/Report"
+#rm -r "ADS Q1-20260504/ADS_Q1/Report"
+##this line is in a comment because report does not exist, and quarto would not render
 ```
 
 ## Question 2
@@ -90,5 +91,19 @@ git commit -m "files for quiz"
 ```
 
 ```{bash}
+#connect to my github folder
+git remote add origin https://github.com/seanyona/quiz_1.git
+#name current branch main
+git branch -M main
+#upload files from directory to github
+git push -u origin main
+```
 
+[**My Github Repository**](https://github.com/seanyona/quiz_1.git)
+
+## Question 5
+
+```{bash}
+#code for a freind to pull the repository to his computer
+git clone https://github.com/seanyona/quiz_1.git
 ```
